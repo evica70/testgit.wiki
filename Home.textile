@@ -1,4 +1,5 @@
 1.DOMOV
+
 Kaj je Potato Airlines?
 Je podjetje, ki se ukvarja z letalskimi prevozi. Mi pa se tukaj osredotočamo na njihovo spletno stran. S pomočjo GitHuba lahko z lahkoto spremljamo nove posodobitve v kodi in tekoče razvijamo naš projekt. Spletno stran želimo urediti tako, da bo čimbolj prijazna kupcem.
 
